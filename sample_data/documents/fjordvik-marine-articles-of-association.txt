@@ -1,0 +1,15 @@
+FICTIONAL DEMONSTRATION DOCUMENT - invented company, not real articles.
+
+Articles of Association
+
+Company name: Fjordvik Marine AS
+Organisation number: 912345678
+Address: Harbour Road 12, 5003 Bergen, Norway
+Document date: 2026-11-15
+
+The company provides marine equipment maintenance and harbour logistics.
+The board of directors represents the company in all matters.
+
+Directors:
+- Ingrid Fjordvik
+- Lars Fjordvik

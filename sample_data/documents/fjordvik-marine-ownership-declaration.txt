@@ -1,0 +1,13 @@
+FICTIONAL DEMONSTRATION DOCUMENT - invented owners, not a real declaration.
+
+Ownership Declaration
+
+Company name: Fjordvik Marine AS
+Organisation number: 912345678
+Document date: 2026-11-15
+
+Beneficial owners:
+- Ingrid Fjordvik - 60%
+- Lars Fjordvik - 40%
+
+All beneficial owners holding 25 percent or more are declared above.

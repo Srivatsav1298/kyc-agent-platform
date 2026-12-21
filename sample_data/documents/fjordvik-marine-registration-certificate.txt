@@ -1,0 +1,15 @@
+FICTIONAL DEMONSTRATION DOCUMENT - invented company, not a real certificate.
+
+Registration Certificate
+
+Company name: Fjordvik Marine AS
+Organisation number: 912345678
+Address: Harbour Road 12, 5003 Bergen, Norway
+Incorporation date: 2015-03-16
+Contact email: compliance@fjordvik-marine.example
+Document date: 2026-11-15
+
+Director: Ingrid Fjordvik
+Director: Lars Fjordvik
+
+This fictional company is registered for marine equipment services.

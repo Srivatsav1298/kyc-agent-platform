@@ -1,0 +1,11 @@
+FICTIONAL DEMONSTRATION DOCUMENT - invented statement, no real account.
+
+Bank Statement
+
+Company name: Fjordvik Marine AS
+Organisation number: 912345678
+Address: Harbour Road 12, 5003 Bergen, Norway
+Document date: 2026-11-30
+
+Opening balance: 125000 NOK
+Closing balance: 141250 NOK

@@ -1,0 +1,24 @@
+[project]
+name = "kyc-agent-platform"
+version = "1.0.0"
+description = "Multi-agent corporate KYC platform with MCP verification, policy RAG, guardian checks, evaluation and observability"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"app/main.py" = ["B008"]
+"tests/conftest.py" = ["E402"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+warn_unused_ignores = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
